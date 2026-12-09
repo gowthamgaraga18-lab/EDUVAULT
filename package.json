@@ -16,11 +16,10 @@
   ],
   "repository": "lydell/js-tokens",
   "scripts": {
-    "test": "mocha --ui tdd",
-    "esprima-compare": "node esprima-compare ./index.js everything.js/es5.js",
-    "build": "node generate-index.js",
-    "dev": "npm run build && npm test"
-  },
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+}
   "devDependencies": {
     "coffeescript": "2.1.1",
     "esprima": "4.0.0",
